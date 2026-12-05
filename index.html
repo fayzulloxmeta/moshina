@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="uz" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOSHINA REMONT — Avtomobil O‘rindiqlarini Ta’mirlash va Qayta Qoplash</title>
+  <meta name="description" content="MOSHINA REMONT — Andijon va O‘zbekiston bo‘ylab professional avtomobil sidinalarini ta'mirlash, charmdan tikish va salon dizayni." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <div class="brand-badge">MR</div>
+        <div>
+          <span class="brand-title">MOSHINA REMONT</span>
+          <span class="brand-sub" data-i18n="brandSub">PREMIUM SEAT STUDIO</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalog" data-i18n="navCatalog">Katalog (50+)</a>
+        <a href="#services" data-i18n="navServices">Xizmatlar</a>
+        <a href="#gallery" data-i18n="navGallery">Oldin / Keyin</a>
+        <a href="#order-section" data-i18n="navOrder">Buyurtma</a>
+        <a href="#contact" data-i18n="navContact">Aloqa</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="uz">🇺🇿 UZB</button>
+          <button type="button" class="lang-btn" data-lang="ru">🇷🇺 RUS</button>
+          <button type="button" class="lang-btn" data-lang="en">🇬🇧 ENG</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">☀️</span>
+        </button>
+
+        <button type="button" class="admin-trigger-btn" id="openAdminBtn">
+          <span>⚙️</span>
+          <span class="hide-mobile" data-i18n="adminBtn">Admin</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-pill">
+          <span class="dot"></span>
+          <span data-i18n="heroBadge">ANDIJON • PREMIUM AVTO ATELYE</span>
+        </div>
+        <div class="hero-brand-kicker">MOSHINA REMONT</div>
+        <h1 class="hero-title" data-i18n="heroTitle">Avtomobilingiz o‘rindiqlariga yangi hayot baxsh etamiz!</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Professional avtomobil sidinalarini ta'mirlash, qayta qoplash va zamonaviy dizayn xizmatlari.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-gold" data-i18n="btnServices">Xizmatlarimiz</a>
+          <a href="#order-section" class="btn btn-outline-gold" data-i18n="btnOrder">Buyurtma berish</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="btnContact">Biz bilan bog‘lanish</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>50+</strong>
+            <span data-i18n="statModels">Avtomobil modellari</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span data-i18n="statLeather">Ekokoja & Alcantara</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>3 Yil</strong>
+            <span data-i18n="statWarranty">Rasmiy kafolat</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-seat-card">
+          <img
+            id="heroSeatImg"
+            src=""
+            alt="MOSHINA REMONT — Avtomobil o'rindig'i (sidina)"
+            class="hero-seat-img"
+          />
+          <div class="hero-price-floating">
+            <span data-i18n="startingFrom">Boshlang‘ich narx</span>
+            <strong id="heroStartingPrice">250,000 UZS</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-strip">
+    <div class="container">
+      <div class="pricing-grid">
+        <div class="price-tier-card">
+          <span class="tier-tag" data-i18n="tier1Tag">STANDART</span>
+          <h3 data-i18n="tier1Title">Oddiy sidina ta’mirlash</h3>
+          <div class="tier-price" id="displayTier1">250,000 UZS</div>
+          <p data-i18n="tier1Desc">Yirtilgan choklar, porolon tiklash va lokal ta’mirlash.</p>
+        </div>
+        <div class="price-tier-card">
+          <span class="tier-tag" data-i18n="tier2Tag">QAYTA QOPLASH</span>
+          <h3 data-i18n="tier2Title">1 ta sidina qoplash</h3>
+          <div class="tier-price" id="displayTier2">450,000 UZS</div>
+          <p data-i18n="tier2Desc">Sifatli avto-mato yoki ekokoja bilan individual tikish.</p>
+        </div>
+        <div class="price-tier-card featured">
+          <span class="tier-tag" data-i18n="tier3Tag">TO‘LIQ SALON</span>
+          <h3 data-i18n="tier3Title">To‘liq salon qoplash</h3>
+          <div class="tier-price" id="displayTier3">2,500,000 UZS</div>
+          <p data-i18n="tier3Desc">Barcha o‘rindiqlar, bosh suyanchiqlar va tirsak qo‘ygichlar.</p>
+        </div>
+        <div class="price-tier-card">
+          <span class="tier-tag" data-i18n="tier4Tag">VIP LUXURY</span>
+          <h3 data-i18n="tier4Title">Premium charm (Nappa)</h3>
+          <div class="tier-price" id="displayTier4">3,500,000 UZS</div>
+          <p data-i18n="tier4Desc">Original Nappa charm, Alcantara va 3D romb dizayn.</p>
+        </div>
+      </div>
+      <div class="price-disclaimer">
+        <span>⚠️</span>
+        <p data-i18n="priceDisclaimer">
+          Muhim eslatma: Ko‘rsatilgan narxlar boshlang‘ich taxminiy qiymat hisoblanadi. Yakuniy narx o‘rindiqlarning holati va tanlangan material turiga qarab belgilanadi.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="catalogKicker">AVTOMOBIL O‘RINDIQLARI KATALOGI</span>
+        <h2 class="section-title" data-i18n="catalogTitle">50+ Avtomobil Modellari Uchun Sidina Xizmatlari</h2>
+        <p class="section-desc" data-i18n="catalogDesc">
+          O‘z avtomobilingiz modelini tanlang, boshlang‘ich narxni ko‘ring va bir zumda buyurtma bering.
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="text" id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Avtomobil nomini yozing (masalan: Gentra, Camry, K5)..." />
+          <button type="button" class="btn btn-gold" id="searchBtn" data-i18n="searchBtn">Qidirish</button>
+        </div>
+
+        <div class="filter-controls">
+          <select id="brandFilter" aria-label="Filter by brand">
+            <option value="ALL" data-i18n="allBrands">Barcha brendlar</option>
+          </select>
+
+          <select id="sortFilter" aria-label="Sort by price">
+            <option value="default" data-i18n="sortDefault">Saralash: Standart</option>
+            <option value="price-asc" data-i18n="sortAsc">Narx: Arzondan qimmatga</option>
+            <option value="price-desc" data-i18n="sortDesc">Narx: Qimmatdan arzonga</option>
+            <option value="name-asc" data-i18n="sortName">Nomi: A - Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="catalog-meta">
+        <span id="catalogCount">50 ta model</span>
+      </div>
+
+      <div class="cars-grid" id="carsGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="servicesKicker">PROFESSIONAL XIZMATLAR</span>
+        <h2 class="section-title" data-i18n="servicesTitle">Bizning Asosiy Xizmatlarimiz</h2>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="galleryKicker">NATIJALAR VA SIFAT</span>
+        <h2 class="section-title" data-i18n="galleryTitle">Oldin va Keyin — O‘rindiqlar Restavratsiyasi</h2>
+        <p class="section-desc" data-i18n="galleryDesc">
+          Slayderni chapga yoki o‘ngga surib, eskirgan sidinalarning yangi ko‘rinishini solishtiring.
+        </p>
+      </div>
+
+      <div class="ba-wrapper">
+        <div class="ba-container" id="baContainer">
+          <img id="baAfterImg" src="" alt="Keyin — Yangilangan charm o'rindiq" class="ba-img ba-after" />
+          <div class="ba-before-clip" id="baBeforeClip">
+            <img id="baBeforeImg" src="" alt="Oldin — Shikastlangan o'rindiq" class="ba-img ba-before" />
+          </div>
+          <div class="ba-slider-line" id="baSliderLine">
+            <div class="ba-slider-handle">⇄</div>
+          </div>
+          <span class="ba-label ba-label-before" data-i18n="labelBefore">OLDIN</span>
+          <span class="ba-label ba-label-after" data-i18n="labelAfter">KEYIN</span>
+        </div>
+      </div>
+
+      <div class="gallery-cards">
+        <div class="gal-card">
+          <img id="galImg1" src="" alt="Qora Nappa charm sidina" />
+          <div class="gal-caption" data-i18n="galCap1">Qora Nappa Charm & Oltin Chok</div>
+        </div>
+        <div class="gal-card">
+          <img id="galImg2" src="" alt="Sport anatomik o'rindiq" />
+          <div class="gal-caption" data-i18n="galCap2">Sport Anatomik Yon Qismlar</div>
+        </div>
+        <div class="gal-card">
+          <img id="galImg3" src="" alt="Cognac jigarrang sidina" />
+          <div class="gal-caption" data-i18n="galCap3">Cognac Jigarrang Premium Qoplama</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="order-section">
+    <div class="container">
+      <div class="order-layout">
+        <div class="order-info">
+          <span class="section-kicker" data-i18n="orderKicker">TEZKOR BUYURTMA</span>
+          <h2 class="section-title" data-i18n="orderTitle">O‘rindiqlaringizni Yangilashga Tayyormisiz?</h2>
+          <p class="section-desc" data-i18n="orderDesc">
+            Formani to‘ldiring yoki to‘g‘ridan-to‘g‘ri Telegram / WhatsApp orqali ustamizga yozing.
+          </p>
+
+          <div class="direct-messengers">
+            <a id="directTelegramBtn" href="https://t.me/moshina_remont" target="_blank" rel="noopener" class="messenger-btn tg-btn">
+              <span>✈️</span>
+              <div>
+                <strong>Telegram Orqali Yozish</strong>
+                <small id="tgHandleDisplay">@moshina_remont</small>
+              </div>
+            </a>
+            <a id="directWhatsappBtn" href="https://wa.me/998901234567" target="_blank" rel="noopener" class="messenger-btn wa-btn">
+              <span>💬</span>
+              <div>
+                <strong>WhatsApp Orqali Yozish</strong>
+                <small id="waNumberDisplay">+998 90 123 45 67</small>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="order-form card" id="orderForm">
+          <h3 data-i18n="formHeading">Buyurtma Qoldirish</h3>
+
+          <div class="form-group">
+            <label for="custName" data-i18n="lblName">Ismingiz *</label>
+            <input type="text" id="custName" required placeholder="Masalan: Sardorbek" />
+          </div>
+
+          <div class="form-group">
+            <label for="custPhone" data-i18n="lblPhone">Telefon raqamingiz *</label>
+            <input type="tel" id="custPhone" required placeholder="+998 90 123 45 67" />
+          </div>
+
+          <div class="form-group">
+            <label for="custCar" data-i18n="lblCar">Avtomobil brendi va modeli *</label>
+            <input type="text" id="custCar" required placeholder="Masalan: Chevrolet Gentra" />
+          </div>
+
+          <div class="form-group">
+            <label for="custService" data-i18n="lblService">Kerakli xizmat turi *</label>
+            <select id="custService" required>
+              <option value="Oddiy sidina ta'mirlash (250,000 UZS)">Oddiy sidina ta’mirlash — 250,000 UZS</option>
+              <option value="Sidina qayta qoplash (450,000 UZS)">Sidina qayta qoplash — 450,000 UZS</option>
+              <option value="To'liq salon qoplash (2,500,000 UZS)">To‘liq salon qoplash — 2,500,000 UZS</option>
+              <option value="Premium charm qoplash (3,500,000 UZS)">Premium charm qoplash — 3,500,000 UZS</option>
+              <option value="Porolon almashtirish">Porolon almashtirish</option>
+              <option value="Sidina isitish tizimi ta'miri">Sidina isitish tizimi ta’miri</option>
+              <option value="Rul va eshik qoplash">Rul va eshik qoplash</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="custNote" data-i18n="lblNote">Qo‘shimcha izoh</label>
+            <textarea id="custNote" rows="3" placeholder="Rang, material yoki muammo haqida yozing..."></textarea>
+          </div>
+
+          <div id="formFeedback" class="form-feedback hidden"></div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-gold full-width" data-i18n="submitOrderBtn">Buyurtmani Saqlash va Yuborish</button>
+          </div>
+          <div class="instant-send-row">
+            <button type="button" id="sendViaTgBtn" class="btn btn-tg-sm">✈️ Telegramda yuborish</button>
+            <button type="button" id="sendViaWaBtn" class="btn btn-wa-sm">💬 WhatsAppda yuborish</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-kicker" data-i18n="contactKicker">BIZ BILAN ALOQA</span>
+        <h2 class="section-title">MOSHINA REMONT — Andijon</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-details card">
+          <div class="contact-item">
+            <span class="c-icon">📞</span>
+            <div>
+              <small data-i18n="cPhone">Telefon raqam</small>
+              <strong id="contactPhoneText">+998 90 123 45 67</strong>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">✈️</span>
+            <div>
+              <small>Telegram</small>
+              <strong id="contactTgText">@moshina_remont</strong>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">💬</span>
+            <div>
+              <small>WhatsApp</small>
+              <strong id="contactWaText">+998 90 123 45 67</strong>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">📍</span>
+            <div>
+              <small data-i18n="cAddress">Ustaxona manzili</small>
+              <strong id="contactAddressText">Andijon shahri, Bobur shoh ko‘chasi, Avtoservis hududi</strong>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">🕒</span>
+            <div>
+              <small data-i18n="cHours">Ish vaqti</small>
+              <strong id="contactHoursText">Dushanba – Shanba: 08:30 – 19:00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="map-box card">
+          <iframe
+            id="mapIframe"
+            title="MOSHINA REMONT Manzil"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=72.3100%2C40.7650%2C72.3750%2C40.8000&layer=mapnik&marker=40.7821%2C72.3442"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="brand-title">MOSHINA REMONT</strong>
+        <p data-i18n="footerTagline">Andijondagi professional avtomobil o‘rindiqlarini ta’mirlash va qayta qoplash markazi.</p>
+      </div>
+      <div class="footer-right">
+        <p>© 2026 MOSHINA REMONT. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop hidden" id="adminModal">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h3>⚙️ MOSHINA REMONT — Admin Panel</h3>
+        <button type="button" class="close-modal-btn" id="closeAdminBtn">✕</button>
+      </div>
+
+      <div id="adminLoginView" class="admin-login-box">
+        <p>Boshqaruv paneliga kirish uchun parolni kiriting (Parol: <code>admin123</code>)</p>
+        <input type="password" id="adminPasswordInput" placeholder="Admin paroli..." />
+        <div id="adminLoginError" class="error-text hidden">Parol noto‘g‘ri!</div>
+        <button type="button" class="btn btn-gold" id="adminLoginSubmit">Kirish</button>
+      </div>
+
+      <div id="adminDashboardView" class="hidden">
+        <div class="admin-tabs">
+          <button type="button" class="admin-tab active" data-tab="carsTab">🚗 Katalog (50+)</button>
+          <button type="button" class="admin-tab" data-tab="ordersTab">📋 Buyurtmalar (<span id="ordersBadge">0</span>)</button>
+          <button type="button" class="admin-tab" data-tab="servicesTab">🛠️ Xizmatlar</button>
+          <button type="button" class="admin-tab" data-tab="settingsTab">📍 Aloqa & Narxlar</button>
+          <button type="button" class="admin-tab logout-tab" id="adminLogoutBtn">Chiqish</button>
+        </div>
+
+        <div class="admin-tab-content" id="carsTab">
+          <form id="adminCarForm" class="admin-form-grid">
+            <input type="hidden" id="editCarId" />
+            <input type="text" id="carBrandInput" placeholder="Brend (masalan: Chevrolet)" required />
+            <input type="text" id="carModelInput" placeholder="Model (masalan: Cobalt)" required />
+            <input type="number" id="carPriceInput" placeholder="Narx UZS (masalan: 350000)" required />
+            <input type="text" id="carDescInput" placeholder="Qisqa tavsif..." required />
+            <input type="text" id="carImgUrlInput" placeholder="Sidina rasm URL (ixtiyoriy)" />
+            <label class="file-upload-btn">
+              📷 Rasm yuklash
+              <input type="file" id="carImgFileInput" accept="image/*" hidden />
+            </label>
+            <button type="submit" class="btn btn-gold" id="saveCarBtn">+ Saqlash</button>
+            <button type="button" class="btn btn-ghost hidden" id="cancelEditCarBtn">Bekor qilish</button>
+          </form>
+
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Rasm</th>
+                  <th>Brend / Model</th>
+                  <th>Narx (UZS)</th>
+                  <th>Amallar</th>
+                </tr>
+              </thead>
+              <tbody id="adminCarsTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="admin-tab-content hidden" id="ordersTab">
+          <div id="adminOrdersList" class="orders-admin-list"></div>
+        </div>
+
+        <div class="admin-tab-content hidden" id="servicesTab">
+          <div id="adminServicesList" class="services-admin-list"></div>
+        </div>
+
+        <div class="admin-tab-content hidden" id="settingsTab">
+          <form id="adminSettingsForm" class="settings-form-grid">
+            <div class="form-group">
+              <label>Telefon raqam</label>
+              <input type="text" id="setPhone" />
+            </div>
+            <div class="form-group">
+              <label>Telegram username (@ bilan)</label>
+              <input type="text" id="setTelegram" />
+            </div>
+            <div class="form-group">
+              <label>WhatsApp raqam (+998...)</label>
+              <input type="text" id="setWhatsapp" />
+            </div>
+            <div class="form-group">
+              <label>Ustaxona manzili</label>
+              <input type="text" id="setAddress" />
+            </div>
+            <div class="form-group">
+              <label>Ish vaqti</label>
+              <input type="text" id="setHours" />
+            </div>
+            <div class="form-group">
+              <label>Xarita Embed URL (iframe src)</label>
+              <input type="text" id="setMapUrl" />
+            </div>
+            <div class="form-group">
+              <label>Standart ta'mirlash narxi (UZS)</label>
+              <input type="number" id="setPrice1" />
+            </div>
+            <div class="form-group">
+              <label>1 ta sidina qoplash narxi (UZS)</label>
+              <input type="number" id="setPrice2" />
+            </div>
+            <div class="form-group">
+              <label>To'liq salon qoplash narxi (UZS)</label>
+              <input type="number" id="setPrice3" />
+            </div>
+            <div class="form-group">
+              <label>Premium charm narxi (UZS)</label>
+              <input type="number" id="setPrice4" />
+            </div>
+            <button type="submit" class="btn btn-gold">Sozlamalarni Saqlash</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
